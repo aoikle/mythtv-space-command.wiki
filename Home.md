@@ -18,10 +18,9 @@ Pull down the channels screen to update what's currently on.  Tap a channel to c
 
 [[https://github.com/aoikle/mythtv-space-command/blob/master/Screenshots/screen-shot-settings.png|alt=Settings Screen]]
 
-The settings screen is in the iOS Settings app.  Note: Mute level is not yet implemented.
+The settings screen is in the iOS Settings app.  Enter the IP address of your MythTV front-end and the port number for the remote control socket found under Settings->General.  Also make sure you have enabled the network remote control checkbox as well also found under Settings->General.  After enabling the remote control interface in MythTV, you might need to restart the front-end for it to actually get enabled. 
 
-
-
+Note: Mute level is not yet implemented.
 
 
 
