@@ -2,7 +2,7 @@
 
 This is a very simple remote controller for MythTV.  It should work for all recent versions of MythTV because it uses it's network control socket, which hasn't changed in a long time.
 
-I created this app because all the other's out there are nearly impossible to use without having to looking down to see where you're pressing.  I also created this app only for the iPhone 4's screen size.
+I created this app because all the other's out there are nearly impossible to use without having to look down to see where you're pressing.  I also created this app only for the iPhone 4's screen size.
 
 All contributions to this app are welcome.
 
