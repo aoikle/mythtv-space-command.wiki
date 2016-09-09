@@ -22,7 +22,13 @@ The settings screen is in the iOS Settings app.  Enter the IP address of your My
 
 Note: Mute level is not yet implemented.
 
+## Troubleshooting
 
+Before you can use MythTV Space Command, verify that you have done the following.
+
+1. On your iPhone, under Settings->MythTV Space Command, set up the IP address and port number of the MythTV Frontend's Network Remote Control Interface found in Settings->General.
+2. You have enabled the Network Remote Control Interface enabled in MythTV Frontend Settings->General. If it was unchecked, select the checkbox and restart the front-end now.
+3. It it's still not working, close the app and re-open to reconnect to the frontend.
 
 
 
